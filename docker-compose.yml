@@ -1,0 +1,6 @@
+services:
+  listmonk:
+    image: listmonk/listmonk:nightly
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
