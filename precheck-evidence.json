@@ -1,0 +1,14 @@
+{
+  "number": 71,
+  "name": "Listmonk",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "runtime_probe+screenshot",
+  "precheck_status": "screenshot_captured",
+  "screenshot_path": "precheck-screenshots/listmonk/x86_64/run.png",
+  "runtime_note": "x86_64 runtime probe returned HTTP 200 with temporary PostgreSQL; listmonk landing page screenshot captured",
+  "submission_status": "not_submitted"
+}
