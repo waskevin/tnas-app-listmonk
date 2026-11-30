@@ -6,9 +6,9 @@
     "amd64",
     "arm64"
   ],
-  "evidence": "runtime_probe+screenshot",
-  "precheck_status": "screenshot_captured",
-  "screenshot_path": "precheck-screenshots/listmonk/x86_64/run.png",
-  "runtime_note": "x86_64 runtime probe returned HTTP 200 with temporary PostgreSQL; listmonk landing page screenshot captured",
+  "evidence": "http_screenshot",
+  "precheck_status": "http_ok",
+  "screenshot_path": "precheck-screenshots/listmonk/x86_64/recheck-official.png",
+  "runtime_note": "Official Listmonk app+PostgreSQL stack started on NAS /Volume2; real HTTP response 200 and landing page screenshot captured; temporary stack and volumes cleaned",
   "submission_status": "not_submitted"
 }
