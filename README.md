@@ -1,6 +1,5 @@
 # Listmonk for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
 
 ## 应用信息
 
@@ -17,5 +16,3 @@
 ## 状态
 
 - 本地说明材料已按官方 Compose 补齐端口、PostgreSQL 依赖和持久化路径。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
